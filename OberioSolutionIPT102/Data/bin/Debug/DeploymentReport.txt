@@ -1,0 +1,21 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Subjects] (Table)
+       Default Constraint: unnamed constraint on [dbo].[Subjects] (Default Constraint)
+       [dbo].[AddSubject] (Procedure)
+       [dbo].[DeleteSubject] (Procedure)
+       [dbo].[GetAllSubjects] (Procedure)
+       [dbo].[SearchSubjects] (Procedure)
+       [dbo].[UpdateSubject] (Procedure)
+
+** Supporting actions
